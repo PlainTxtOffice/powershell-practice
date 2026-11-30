@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-24
+last_updated: 2026-11-29
 ---
 
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
@@ -60,6 +60,11 @@ and the [App Store](https://apps.apple.com/app/id6837567736).
 - Type examples into the emulator to see their recorded output. Nothing you
   type runs on your device.
 - Send a bug report or feature request from inside the app.
+- From version 1.3.0: unlock **Premium**, an optional
+  one-time purchase, for an Advanced pack of 35 more cmdlets in four more
+  categories, 12 more pipeline questions, and five more guides, and to keep up
+  to 30 sandbox projects. The app without Premium is named **Standard**; it
+  has everything else in this list and keeps one sandbox project.
 
 Version 1.2.0 arranges the app into four tabs: **Home**, **Practice**,
 **Emulator**, and **Docs**. **Docs** holds the cmdlet library under **Commands**
@@ -68,16 +73,20 @@ and adds sandbox projects, and **Home** adds a **Send Feedback** button. The
 **Progress** tab and its totals are not part of that layout; learned marks and
 quiz records carry over, and **Reset All Progress** moves to the **About**
 section under **Docs**, **Guides**. Pipeline rounds can have 1 to 14 questions,
-and the app remembers the number you choose. Version 1.2.0 is on the App Store
-and Google Play. Version 1.1.0 has the tabs **Learn**,
+and the app remembers the number you choose. Version 1.2.0 was released on the
+App Store and Google Play. Version 1.1.0 has the tabs **Learn**,
 **Practice**, **Progress**, and **Docs**.
+
+Version 1.3.0 makes **About** a third part of **Docs**, beside **Commands**
+and **Guides**, with **Premium**, **Privacy**, **Send Feedback**, and
+**Reset All Progress**.
 
 ## Download
 
 | Platform | Download | Notes |
 | --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice) | Version 1.2.0, with the four-tab layout and sandbox projects. Requires Android 8.0 or later. |
-| iOS | [App Store](https://apps.apple.com/app/id6837567736) | Version 1.2.0, with the four-tab layout and sandbox projects. Requires iOS 26.5 or later on iPhone or iPad. |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice) | Version 1.3.0, with the optional Premium purchase and its Advanced pack. Requires Android 8.0 or later. |
+| iOS | [App Store](https://apps.apple.com/app/id6837567736) | Version 1.3.0, with the optional Premium purchase and its Advanced pack. Requires iOS 26.5 or later on iPhone or iPad. |
 
 ## User Manual
 
@@ -92,8 +101,9 @@ Send bug reports and feature requests to
 [GitHub Issues](https://github.com/PlainTxtOffice/powershell-practice/issues).
 In the app, **Send Feedback** prepares an email for you to send; version 1.2.0
 and earlier address it to `support@plaintxtoffice.com`. In version 1.2.0, find
-it on the **Home** tab and under **About** in **Docs**, **Guides**. In version
-1.1.0, it is under **About** in **Docs**, and on Android also in
+it on the **Home** tab and under **About** in **Docs**, **Guides**. In
+version 1.3.0, it is on the **Home** tab and under **Docs**, **About**. In
+version 1.1.0, it is under **About** in **Docs**, and on Android also in
 **More options** (three dots) on any tab. In iOS version 1.0.0, it is on the
 **Learn** tab's toolbar.
 

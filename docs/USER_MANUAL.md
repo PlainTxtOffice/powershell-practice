@@ -1,9 +1,9 @@
 ---
-last_updated: 2026-11-24
-version: 6.5.1
+last_updated: 2026-11-29
+version: 6.6.2
 product_versions:
   ios: "1.3.0"
-  android: "1.2.0"
+  android: "1.3.0"
 generated_from: "dev-docs/specs/USER_MANUAL_SPEC.instructions.md"
 ---
 
@@ -24,7 +24,7 @@ and type examples into an emulator to see their recorded output.
 | --- | --- |
 | Platform | Android, on phones and tablets; iOS, on iPhone and iPad |
 | Interface | Touch interface with four tabs: **Home**, **Practice**, **Emulator**, and **Docs**. This layout is in version 1.2.0 on both platforms. Version 1.1.0 has the tabs **Learn**, **Practice**, **Progress**, and **Docs** |
-| Version | Android 1.2.0, iOS 1.3.0. Google Play has Android 1.2.0. The App Store has iOS 1.2.0; 1.3.0 is in development |
+| Version | Android 1.3.0, iOS 1.3.0. Google Play has Android 1.3.0. The App Store has iOS 1.2.0; 1.3.0 is in development |
 
 <!-- Verified from: platform/ios/powershell-practice.xcodeproj/project.pbxproj [MARKETING_VERSION, TARGETED_DEVICE_FAMILY, INFOPLIST_KEY_CFBundleDisplayName] -->
 <!-- Verified from: platform/ios/powershell-practice/ContentView.swift [ContentView, AppTab] -->
@@ -39,18 +39,43 @@ version shows a **Learn** tab, see
 PowerShell Practice does not run PowerShell commands or connect to a
 PowerShell server. It checks your quiz answers on the device.
 
-On iOS, a paid add-on named **Full Access** is planned for version 1.3.0. It is
+On iOS, a paid add-on named **Premium** is planned for version 1.3.0. It is
 a one-time purchase, not a subscription, and it is not yet available. It adds an
 Advanced pack of 35 cmdlets in four more categories (**Scripting**,
 **Remoting & Jobs**, **System Administration**, and **Modules & Data**), 12 more
 pipeline questions, and five more guides, and it lets the emulator keep up to 30
-sandbox projects. Without Full Access, the app has the 38 cmdlets, 14 pipeline
-questions, and five guides described here, and in version 1.3.0 the emulator
-keeps one sandbox project.
+sandbox projects. The app without Premium is named **Standard**. Standard has
+the 38 cmdlets, 14 pipeline questions, and five guides described here, and in
+version 1.3.0 its emulator keeps one sandbox project.
+
+Android version 1.3.0, which is on Google Play,
+adds the same Premium, Advanced pack, and sandbox project limits. There,
+Premium is sold through Google Play and stays with your Google account. To open
+the **Premium** screen on Android, tap the **Docs** tab, then **About**, then
+**Unlock Premium**; tap a locked cmdlet or guide; tap **Unlock Advanced
+Topics** at the end of the **Practice** tab; or tap **Unlock Premium** on the
+**New Project** form. The screen shows the price from Google Play, an **Unlock
+for** button with that price, and **Restore Purchases**. It opens as a screen
+with a **Back** button. After a purchase, **About** shows **Premium:
+Unlocked**. Real purchases have not been tested on Android.
+
+On Android, a purchase that Google Play has not finished, such as one paid for
+later in cash, shows **Your purchase is waiting for payment or approval** and
+leaves Premium locked until Google Play confirms it. If Google Play refunds
+the purchase, Premium locks again the next time the app checks. The app checks
+that each purchase carries Google Play's signature for this app; if it does
+not, the screen says **Your purchase could not be verified. Tap Restore
+Purchases to try again.** and Premium stays locked.
 
 <!-- Verified from: platform/ios/powershell-practice/Models/AdvancedLibrary.swift [CommandLibrary.advanced, PipelineLibrary.advanced, GuideLibrary.advanced] -->
-<!-- Verified from: platform/ios/powershell-practice/Premium/FullAccess.swift [FullAccess] -->
-<!-- Verified from: platform/ios/powershell-practice/Sandbox/SandboxLibrary.swift [freeProjectLimit, projectLimit] -->
+<!-- Verified from: platform/ios/powershell-practice/Premium/Premium.swift [Premium] -->
+<!-- Verified from: platform/ios/powershell-practice/Sandbox/SandboxLibrary.swift [standardProjectLimit, projectLimit] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/AdvancedLibrary.kt [advancedCommands, advancedPipelines, advancedGuideList] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/Premium.kt [PremiumProduct, Entitlement, PurchaseOutcome] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/PurchaseSignature.kt [PurchaseSignature] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/data/PremiumAccess.kt [PremiumAccess] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/premium/PremiumScreen.kt [PremiumScreen, PurchaseCard] -->
+<!-- Verified from: platform/android/app/src/main/res/values/strings.xml [premium_unlock_for, premium_restore, premium_pending, docs_unlock_premium, docs_premium_unlocked] -->
 
 <!-- Verified from: docs/PRIVACY.md [On your device] -->
 
@@ -228,12 +253,15 @@ matches your search, the app shows a no-results message. To clear the search,
 tap **Clear search** (the X) in the field.
 
 In the planned iOS version 1.3.0, the cmdlets of the Advanced pack are listed
-after the others with a lock. Tapping a locked cmdlet opens the **Full Access**
-screen, where you can buy Full Access or tap **Restore Purchases**. With Full
-Access they open like any other cmdlet.
+after the others with a lock. Tapping a locked cmdlet opens the **Premium**
+screen, where you can buy Premium or tap **Restore Purchases**. With
+Premium they open like any other cmdlet. Android version 1.3.0 lists them the
+same way, and each locked category has the note **Part of the Advanced pack.
+Tap a command to see Premium.**
 
 <!-- Verified from: platform/ios/powershell-practice/Views/DocsView.swift [CommandSearchField, CommandSections.results(in:), CommandRow] -->
-<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/DocsScreen.kt [SearchField, CommandListItem, NoResults] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/DocsScreen.kt [SearchField, CommandListItem, NoResults, LockIcon] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/CommandListViewModel.kt [commandSections] -->
 
 ### Study a Cmdlet
 
@@ -313,10 +341,16 @@ the time. **Start Quiz** is unavailable when the selection is empty. For
 **Needs Review**, the app explains that commands you miss in quizzes will show
 up there.
 
+In Android version 1.3.0, quizzes with Standard never ask about an Advanced
+pack cmdlet or offer one as a choice, and the **Practice** list has only the
+seven Standard categories. With Premium, **All Commands** holds 73 cmdlets and
+the list adds the four Advanced pack categories.
+
 <!-- Verified from: platform/ios/powershell-practice/Models/Quiz.swift [QuizBuilder.makeQuestions] -->
 <!-- Verified from: platform/ios/powershell-practice/Models/CommandProgress.swift [needsReview] -->
 <!-- Verified from: platform/ios/powershell-practice/Views/PracticeView.swift [PracticeScope.menuLabel, startQuizSection footer] -->
-<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/practice/PracticeScreen.kt [scopeTitle] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/practice/PracticeScreen.kt [scopeTitle, ScopePicker] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/quiz/QuizViewModel.kt [QuizViewModel] -->
 
 These choices apply only to the quiz you start. The app does not keep them
 after it closes.
@@ -407,6 +441,10 @@ or to **Needs Review**. To leave early, tap **End Practice**. The app asks
 **End this practice?**; tap **End Practice** again to confirm. On Android, the
 system Back gesture during a round asks the same question.
 
+In Android version 1.3.0, a round with Premium has 1 to 26 questions, because
+Premium adds 12 pipelines. With Standard it stays at 1 to 14 and uses only the
+Standard pipelines.
+
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/Pipeline.kt [PipelineQuizBuilder, PipelineLibrary] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/practice/PracticeScreen.kt [PracticeScreen] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/pipeline/PipelineViewModel.kt [MIN_PIPELINE_QUESTIONS, MAX_PIPELINE_QUESTIONS, DEFAULT_PIPELINE_QUESTIONS, resolvedPipelineQuestionCount] -->
@@ -436,10 +474,16 @@ lists that cmdlet's examples; tap one to fill it in. At the top of the screen,
 `PS C:\Users\alex> Get-Location`. The emulator keeps what you typed while you
 use other tabs, until the app closes.
 
+In Android version 1.3.0 with Standard, typing an Advanced pack cmdlet or
+alias, such as `Invoke-Command`, gives a note that it is part of the Advanced
+pack and that Premium is unlocked under **Docs**, **About**. It does not show
+the recorded output. With Premium, the emulator answers the Advanced pack's
+examples like any others.
+
 <!-- Verified from: platform/ios/powershell-practice/Views/EmulatorView.swift [EmulatorView, EntryView] -->
 <!-- Verified from: platform/ios/powershell-practice/Models/PracticeTerminal.swift [PracticeTerminal.reply] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/terminal/EmulatorScreen.kt [EmulatorScreen, EmulatorTools, InputRow] -->
-<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/PracticeTerminal.kt [PracticeTerminal.reply] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/PracticeTerminal.kt [PracticeTerminal.reply, TerminalReply.Locked] -->
 
 ### Use Sandbox Projects
 
@@ -451,9 +495,13 @@ version 1.2.0 adds them too. There, the menu is the name under **Emulator**,
 which reads **Examples** until you choose a project: tap it wherever these steps
 say to tap **Projects**. **Try an Example** shows only in **Examples**.
 
-In the planned iOS version 1.3.0, the app keeps one sandbox project without Full
-Access and up to 30 with it. Projects you already have stay usable either way.
-To create another without Full Access, first delete the projects you have.
+In the planned iOS version 1.3.0, Standard keeps one sandbox project and
+Premium keeps up to 30. Projects you already have stay usable either way. To
+create another with Standard, first delete the projects you have.
+
+Android version 1.3.0 has the same limits. When Standard already has a
+project, the **New Project** form says **Standard keeps one sandbox project.
+Premium keeps up to 30.** and has an **Unlock Premium** row.
 
 To create a project:
 
@@ -510,7 +558,7 @@ screen is cleared when the app closes.
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/terminal/NewSandboxProjectScreen.kt [NewSandboxProjectScreen, NewProjectForm] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/terminal/SandboxProjectsScreen.kt [SandboxProjectsScreen] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/domain/sandbox/powershell/PowerShellFileCmdlets.kt [fileCmdlets] -->
-<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/data/SandboxLibrary.kt [SandboxLibrary] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/data/SandboxLibrary.kt [SandboxLibrary, STANDARD_PROJECT_LIMIT, PROJECT_LIMIT, needsPremiumToCreate] -->
 
 ### Read the Guides
 
@@ -527,12 +575,20 @@ your own functions. Each guide has worked examples with their output. Tap
 In the planned iOS version 1.3.0, an **Advanced** group lists five more guides:
 **Handling Errors**, **Functions and Parameters**, **Loops and Conditions**,
 **Splatting and Custom Objects**, and **PowerShell Profiles**. They show a lock
-until Full Access is unlocked. **Full Access**, in the **About** group below
-them, opens the screen for buying it or restoring a purchase.
+until Premium is unlocked.
+
+In that version, **About** is a third part of **Docs**, beside **Commands** and
+**Guides**, instead of a section below the guides. It holds **Premium**,
+which opens the screen for buying it or restoring a purchase, then **Privacy**,
+**Send Feedback**, **Reset All Progress**, and the app version.
+
+Android version 1.3.0 has the same **Advanced** group of guides and the same
+**About** part. Its first row reads **Unlock Premium**, or **Premium:
+Unlocked** once you own it.
 
 <!-- Verified from: platform/ios/powershell-practice/Models/GuideLibrary.swift [GuideLibrary.all] -->
-<!-- Verified from: platform/ios/powershell-practice/Views/DocsView.swift [GuideSections, GuideView] -->
-<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/DocsScreen.kt [DocsScreen, GuideListItem] -->
+<!-- Verified from: platform/ios/powershell-practice/Views/DocsView.swift [DocsSegment, GuideSections, AboutSections, GuideView] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/DocsScreen.kt [DocsScreen, DocsSegment, GuideListItem] -->
 
 ### Read the Privacy Information
 
@@ -543,6 +599,9 @@ them, opens the screen for buying it or restoring a purchase.
 1. At the end, tap **Contact Plain Text Office** to open the developer's
    website. On iPhone and iPad, **Send Feedback** above it opens the feedback
    screen.
+
+In the planned iOS version 1.3.0, tap the **Docs** tab, then **About**, then
+**Privacy**. Android version 1.3.0 has it in the same place.
 
 On iPhone and iPad, the screen ends with an **About** note: PowerShell is a
 trademark of Microsoft Corporation, and PowerShell Practice is an independent
@@ -563,6 +622,9 @@ record, so you can start over.
 1. When the app asks **Reset all progress?**, tap **Reset**. To keep your
    progress, tap **Cancel** instead.
 
+In the planned iOS version 1.3.0, tap the **Docs** tab, then **About**, then
+**Reset All Progress**. Android version 1.3.0 has it in the same place.
+
 This cannot be undone. **Reset All Progress** is unavailable until you have
 marked a cmdlet as learned or answered a quiz question. If the reset fails,
 the app shows **Couldn't reset progress** and leaves your progress unchanged.
@@ -581,7 +643,7 @@ only to the quiz you start and reset when the app closes.
 
 | Setting | Default | Accepted values | How to change it |
 | --- | --- | --- | --- |
-| Pipeline **Questions** | 10 | 1 to 14, in steps of 1 | On the **Practice** tab, under **Pipelines**, tap **Fewer questions** (minus) or **More questions** (plus) |
+| Pipeline **Questions** | 10 | 1 to 14, in steps of 1; 1 to 26 with Premium in Android version 1.3.0 | On the **Practice** tab, under **Pipelines**, tap **Fewer questions** (minus) or **More questions** (plus) |
 
 The new number applies to the next round you start and is kept when the app
 closes. **Reset All Progress** does not change it.
@@ -677,6 +739,7 @@ has no user-visible log files.
 | **Couldn't save your answer** appears during a quiz. | The answer could not be recorded. | Tap **OK** and continue. That question's result was not recorded. |
 | The emulator says a command is outside the cmdlet library. | The emulator only knows the cmdlets in the app and their examples. | Look up a cmdlet in **Docs** and type one of its examples, or tap **Try an Example**. |
 | There is no **Progress** tab. | Version 1.2.0 does not have one. | See a cmdlet's **Quiz record** on its detail screen, and its learned mark in **Docs**. To clear your records, use **Reset All Progress** under **Docs**, **Guides**, **About**. |
+| The **Premium** screen says **Google Play is not available right now.** (Android version 1.3.0) | The app could not get the price from Google Play. The device may be offline, have no Google Play Store, or have no Google account signed in. | Check the connection and the Play Store, then tap **Try Again**. The rest of the app works as before. |
 | **Reset All Progress** is unavailable. | There are no learned marks or quiz records to clear. | Nothing needs resetting. |
 | **Couldn't reset progress** appears. | The records could not be cleared. | Tap **OK** and try again. Your progress was not changed. |
 
@@ -706,13 +769,22 @@ the device. Only the contact links, such as **Contact Plain Text Office** and
 **Open contact form**, open a website, and sending feedback opens your email
 app.
 
-In the planned iOS version 1.3.0, buying Full Access or restoring a purchase
-needs a connection to the App Store. Once unlocked, Full Access works without a
+In the planned iOS version 1.3.0, buying Premium or restoring a purchase
+needs a connection to the App Store. Once unlocked, Premium works without a
 connection.
+
+In Android version 1.3.0, buying Premium or restoring a purchase needs a
+connection to Google Play. The app reads your purchase from the Google Play
+Store app on the device each time it opens and stores no record of its own.
+Whether Premium stays unlocked on Android while the device is offline has not
+been tested. Unlike earlier Android versions, version 1.3.0 can use the
+internet: the Google Play billing software it includes can contact Google.
 
 <!-- Verified from: docs/PRIVACY.md [On your device] -->
 <!-- Verified from: platform/ios/powershell-practice/PrivacyPolicyView.swift [Link] -->
 <!-- Verified from: platform/ios/powershell-practice/Feedback.swift [FeedbackView] -->
+<!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/data/PlayBillingStore.kt [PlayBillingStore] -->
+<!-- Verified from: platform/android/app/src/main/res/values/strings.xml [privacy_services_body, premium_store_unavailable, premium_try_again] -->
 
 ### Do aliases count as answers?
 
@@ -746,12 +818,12 @@ screen in the app. The **Home** button is in version 1.2.0 and later.
 
 | Platform | How to open feedback |
 | --- | --- |
-| iOS | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In version 1.1.0, **Send Feedback** is in the **About** section of the **Docs** tab; in version 1.0.0, it is on the **Learn** tab's toolbar. |
-| Android | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In version 1.1.0, tap the **Docs** tab, then **Send feedback** in the **About** section, or tap **More options** (three dots) on any tab, then **Send feedback**. |
+| iOS | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In the planned version 1.3.0, tap the **Docs** tab, then **About**, then **Send Feedback**. In version 1.1.0, **Send Feedback** is in the **About** section of the **Docs** tab; in version 1.0.0, it is on the **Learn** tab's toolbar. |
+| Android | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In version 1.3.0, tap the **Docs** tab, then **About**, then **Send Feedback**. In version 1.1.0, tap the **Docs** tab, then **Send feedback** in the **About** section, or tap **More options** (three dots) on any tab, then **Send feedback**. |
 
 <!-- Verified from: platform/ios/powershell-practice/Feedback.swift [Feedback, FeedbackButton, FeedbackView] -->
 <!-- Verified from: platform/ios/powershell-practice/Views/HomeView.swift [HomeView] -->
-<!-- Verified from: platform/ios/powershell-practice/Views/DocsView.swift [GuideSections] -->
+<!-- Verified from: platform/ios/powershell-practice/Views/DocsView.swift [GuideSections, AboutSections] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/home/HomeScreen.kt [FeedbackPill] -->
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/powershellpractice/feature/docs/DocsScreen.kt [DocsScreen] -->
 
