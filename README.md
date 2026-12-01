@@ -1,7 +1,4 @@
----
-last_updated: 2026-11-29
----
-
+<!-- last_updated: 2026-12-01 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -16,10 +13,9 @@ last_updated: 2026-11-29
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice"><img src="https://img.shields.io/badge/release-Google%20Play-blue" alt="Android release: Google Play"></a>
-  <a href="https://apps.apple.com/app/id6837567736"><img src="https://img.shields.io/badge/release-App%20Store-blue" alt="iOS release: App Store"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-informational" alt="License: Proprietary"></a>
-  <a href="#download"><img src="https://img.shields.io/badge/platform-Android%20%7C%20iOS-3DDC84" alt="Platforms: Android and iOS"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-blue" alt="License: Proprietary"></a>
+  <a href="https://apps.apple.com/app/id6837567736"><img src="https://img.shields.io/badge/platform-iOS-555555" alt="Platform: iOS"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice"><img src="https://img.shields.io/badge/platform-Android-555555" alt="Platform: Android"></a>
 </p>
 <!-- rumdl-enable MD033 MD041 -->
 
@@ -31,11 +27,8 @@ PowerShell has hundreds of commands, and remembering their names, aliases, and
 syntax takes practice. PowerShell Practice gives you a pocket reference of
 common cmdlets, from getting help and working with files to the pipeline,
 processes, output, and networking, along with quizzes that check what you
-remember. Everything works on your device, with no account and no PowerShell
-connection needed. The app runs on Android phones and tablets and on iPhone
-and iPad, and is available on
-[Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice)
-and the [App Store](https://apps.apple.com/app/id6837567736).
+remember. Everything works on your device, and the app does not connect to
+PowerShell.
 
 ## Features
 
@@ -73,9 +66,8 @@ and adds sandbox projects, and **Home** adds a **Send Feedback** button. The
 **Progress** tab and its totals are not part of that layout; learned marks and
 quiz records carry over, and **Reset All Progress** moves to the **About**
 section under **Docs**, **Guides**. Pipeline rounds can have 1 to 14 questions,
-and the app remembers the number you choose. Version 1.2.0 was released on the
-App Store and Google Play. Version 1.1.0 has the tabs **Learn**,
-**Practice**, **Progress**, and **Docs**.
+and the app remembers the number you choose. Version 1.1.0 has the tabs
+**Learn**, **Practice**, **Progress**, and **Docs**.
 
 Version 1.3.0 makes **About** a third part of **Docs**, beside **Commands**
 and **Guides**, with **Premium**, **Privacy**, **Send Feedback**, and
