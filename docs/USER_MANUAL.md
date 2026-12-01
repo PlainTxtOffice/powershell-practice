@@ -1,6 +1,6 @@
 ---
-last_updated: 2026-11-29
-version: 6.6.2
+last_updated: 2026-12-01
+version: 6.6.3
 product_versions:
   ios: "1.3.0"
   android: "1.3.0"
@@ -24,7 +24,7 @@ and type examples into an emulator to see their recorded output.
 | --- | --- |
 | Platform | Android, on phones and tablets; iOS, on iPhone and iPad |
 | Interface | Touch interface with four tabs: **Home**, **Practice**, **Emulator**, and **Docs**. This layout is in version 1.2.0 on both platforms. Version 1.1.0 has the tabs **Learn**, **Practice**, **Progress**, and **Docs** |
-| Version | Android 1.3.0, iOS 1.3.0. Google Play has Android 1.3.0. The App Store has iOS 1.2.0; 1.3.0 is in development |
+| Version | Android 1.3.0, iOS 1.3.0. Google Play has Android 1.3.0. The App Store has iOS 1.3.0 |
 
 <!-- Verified from: platform/ios/powershell-practice.xcodeproj/project.pbxproj [MARKETING_VERSION, TARGETED_DEVICE_FAMILY, INFOPLIST_KEY_CFBundleDisplayName] -->
 <!-- Verified from: platform/ios/powershell-practice/ContentView.swift [ContentView, AppTab] -->
@@ -39,8 +39,9 @@ version shows a **Learn** tab, see
 PowerShell Practice does not run PowerShell commands or connect to a
 PowerShell server. It checks your quiz answers on the device.
 
-On iOS, a paid add-on named **Premium** is planned for version 1.3.0. It is
-a one-time purchase, not a subscription, and it is not yet available. It adds an
+On iOS, version 1.3.0, which is on the App Store, adds a paid add-on named
+**Premium**. It is a one-time purchase, not a subscription, sold through the
+App Store. It adds an
 Advanced pack of 35 cmdlets in four more categories (**Scripting**,
 **Remoting & Jobs**, **System Administration**, and **Modules & Data**), 12 more
 pipeline questions, and five more guides, and it lets the emulator keep up to 30
@@ -106,7 +107,7 @@ It needs no account.
 
 Install PowerShell Practice on your iPhone or iPad from the
 [App Store](https://apps.apple.com/app/id6837567736). It needs no account.
-The App Store has version 1.2.0.
+The App Store has version 1.3.0.
 
 <!-- Verified from: platform/ios/powershell-practice.xcodeproj/project.pbxproj [PRODUCT_BUNDLE_IDENTIFIER, MARKETING_VERSION] -->
 
@@ -252,7 +253,7 @@ A check mark next to a cmdlet means you marked it as learned. If nothing
 matches your search, the app shows a no-results message. To clear the search,
 tap **Clear search** (the X) in the field.
 
-In the planned iOS version 1.3.0, the cmdlets of the Advanced pack are listed
+In iOS version 1.3.0, the cmdlets of the Advanced pack are listed
 after the others with a lock. Tapping a locked cmdlet opens the **Premium**
 screen, where you can buy Premium or tap **Restore Purchases**. With
 Premium they open like any other cmdlet. Android version 1.3.0 lists them the
@@ -495,7 +496,7 @@ version 1.2.0 adds them too. There, the menu is the name under **Emulator**,
 which reads **Examples** until you choose a project: tap it wherever these steps
 say to tap **Projects**. **Try an Example** shows only in **Examples**.
 
-In the planned iOS version 1.3.0, Standard keeps one sandbox project and
+In iOS version 1.3.0, Standard keeps one sandbox project and
 Premium keeps up to 30. Projects you already have stay usable either way. To
 create another with Standard, first delete the projects you have.
 
@@ -572,7 +573,7 @@ singular nouns, capitalization, parameter names and aliases, and how to name
 your own functions. Each guide has worked examples with their output. Tap
 **Copy** beside a command to paste it into the emulator.
 
-In the planned iOS version 1.3.0, an **Advanced** group lists five more guides:
+In iOS version 1.3.0, an **Advanced** group lists five more guides:
 **Handling Errors**, **Functions and Parameters**, **Loops and Conditions**,
 **Splatting and Custom Objects**, and **PowerShell Profiles**. They show a lock
 until Premium is unlocked.
@@ -600,7 +601,7 @@ Unlocked** once you own it.
    website. On iPhone and iPad, **Send Feedback** above it opens the feedback
    screen.
 
-In the planned iOS version 1.3.0, tap the **Docs** tab, then **About**, then
+In iOS version 1.3.0, tap the **Docs** tab, then **About**, then
 **Privacy**. Android version 1.3.0 has it in the same place.
 
 On iPhone and iPad, the screen ends with an **About** note: PowerShell is a
@@ -622,7 +623,7 @@ record, so you can start over.
 1. When the app asks **Reset all progress?**, tap **Reset**. To keep your
    progress, tap **Cancel** instead.
 
-In the planned iOS version 1.3.0, tap the **Docs** tab, then **About**, then
+In iOS version 1.3.0, tap the **Docs** tab, then **About**, then
 **Reset All Progress**. Android version 1.3.0 has it in the same place.
 
 This cannot be undone. **Reset All Progress** is unavailable until you have
@@ -769,7 +770,7 @@ the device. Only the contact links, such as **Contact Plain Text Office** and
 **Open contact form**, open a website, and sending feedback opens your email
 app.
 
-In the planned iOS version 1.3.0, buying Premium or restoring a purchase
+In iOS version 1.3.0, buying Premium or restoring a purchase
 needs a connection to the App Store. Once unlocked, Premium works without a
 connection.
 
@@ -818,7 +819,7 @@ screen in the app. The **Home** button is in version 1.2.0 and later.
 
 | Platform | How to open feedback |
 | --- | --- |
-| iOS | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In the planned version 1.3.0, tap the **Docs** tab, then **About**, then **Send Feedback**. In version 1.1.0, **Send Feedback** is in the **About** section of the **Docs** tab; in version 1.0.0, it is on the **Learn** tab's toolbar. |
+| iOS | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In version 1.3.0, tap the **Docs** tab, then **About**, then **Send Feedback**. In version 1.1.0, **Send Feedback** is in the **About** section of the **Docs** tab; in version 1.0.0, it is on the **Learn** tab's toolbar. |
 | Android | Tap **Send Feedback** on the **Home** tab, or tap the **Docs** tab, then **Guides**, then **Send Feedback** in the **About** section. In version 1.3.0, tap the **Docs** tab, then **About**, then **Send Feedback**. In version 1.1.0, tap the **Docs** tab, then **Send feedback** in the **About** section, or tap **More options** (three dots) on any tab, then **Send feedback**. |
 
 <!-- Verified from: platform/ios/powershell-practice/Feedback.swift [Feedback, FeedbackButton, FeedbackView] -->
