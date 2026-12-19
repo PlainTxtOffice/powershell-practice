@@ -30,12 +30,14 @@ output, and networking. Test yourself with quizzes that check what you remember.
 
 ## Features
 
-- Practice common cmdlets in the emulator.
+- Learn common cmdlets in quizzes.
+- Practice the commands you learn in the emulator.
 - Read the syntax, worked examples, and any aliases or tips for each cmdlet.
   Copy a command to try it in the emulator.
 - Mark cmdlets as learned; learned cmdlets show a check mark in the list.
-- Choose multiple choice or type the command yourself. Select 5 to 30 questions,
-  up to the number of cmdlets in your selection.
+- Choose multiple choice or type the command yourself.
+- Select the number of questions per session, up to the number of cmdlets in
+  your selection.
 - See your score and the cmdlets you missed at the end of each quiz.
 - See each cmdlet's quiz record, and quiz yourself on the cmdlets that need
   review.
