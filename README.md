@@ -16,6 +16,12 @@
   <a href="https://apps.apple.com/app/id6837567736"><img src="https://img.shields.io/badge/platform-iOS-0066CC" alt="Platform: iOS"></a>
   <a href="https://play.google.com/store/apps/details?id=com.plaintxtoffice.powershellpractice"><img src="https://img.shields.io/badge/platform-Android-08783E" alt="Platform: Android"></a>
 </p>
+
+<p align="center">
+  <a href="#download">Download</a> ·
+  <a href="docs/USER_MANUAL.md">User manual</a> ·
+  <a href="https://plaintxtoffice.com/apps/powershell-practice/">Website</a>
+</p>
 <!-- rumdl-enable MD033 MD041 -->
 
 ---
