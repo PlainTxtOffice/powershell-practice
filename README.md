@@ -23,15 +23,14 @@
 ## About
 
 PowerShell has hundreds of commands, and remembering their names, aliases, and
-syntax takes practice. PowerShellPractice gives you a pocket reference of
-common cmdlets, from getting help and working with files to the pipeline,
-processes, output, and networking, along with quizzes that check what you
-remember. Everything works on your device, and the app does not connect to
-PowerShell.
+syntax takes practice. PowerShellPractice gives you a way of practicing away
+from your desktop, with a virtual Windows computer and a reference of common
+cmdlets, from getting help and working with files to the pipeline, processes,
+output, and networking. Test yourself with quizzes that check what you remember.
 
 ## Features
 
-- Browse common cmdlets in seven categories, or search by name, alias, or task.
+- Practice common cmdlets in the emulator.
 - Read the syntax, worked examples, and any aliases or tips for each cmdlet.
   Copy a command to try it in the emulator.
 - Mark cmdlets as learned; learned cmdlets show a check mark in the list.
@@ -54,10 +53,11 @@ PowerShell.
 - Open **Settings** from the gear on **Home** to choose **System**, **Light**,
   or **Dark**. Windows Terminal follows that choice. You can also change the
   name in the prompt or choose a different emulator style.
-- **Standard** includes 38 cmdlets, five guides, quizzes, the Windows Terminal
-  style, and one sandbox project. A one-time **Premium** purchase adds 35
-  cmdlets in four more categories and five additional guides. It unlocks three
-  emulator styles and raises the project limit to 30.
+- **Standard** includes common cmdlets, short guides, quizzes, the Windows
+  Terminal style, and one sandbox project.
+- A one-time **Premium** purchase adds more advanced cmdlets in more categories
+  and additional guides. It unlocks three emulator styles and raises the project
+  limit to 30.
 
 ## Download
 
